@@ -69,6 +69,9 @@ PRODUCT_PACKAGES += \
     hardware.sku.XT2315-4.prop \
     hardware.sku.XT2315-5.prop
 
+# Sensors
+$(call soong_config_set_bool,moto_sensors,udfps,false)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
